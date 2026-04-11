@@ -1,5 +1,5 @@
 ---
-title: Content Consumer
+title: Index
 ---
 
 Hello fellow Content Consumers.
